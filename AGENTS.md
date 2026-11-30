@@ -1,6 +1,6 @@
 # Istruzioni operative — Stringhe
 
-**Versione AGENTS: v3.5.1 — 06/11/2026 (Europe/Rome).**
+**Versione AGENTS: v3.6.0 — 30/11/2026 (Europe/Rome).**
 
 Questo file orienta Codex nel repository `rickymusu-bit/fisica`. Le regole didattiche generali risiedono nel `MASTER_PROMPT.md`, quelle specialistiche nei documenti canonici richiamati qui: non duplicarli integralmente. Applica le richieste esplicite per il compito corrente; segnala conflitti non risolti senza inventare priorità. Autorizzazioni storiche di PR completate non consentono modifiche o pubblicazioni successive.
 
@@ -27,6 +27,13 @@ Applica le soglie di A4: per quantità di modulo maggiore di 9999 oppure non nul
 Le note servono per precisazioni brevi che alleggeriscono il testo, non per ripetizioni o approfondimenti sproporzionati. Usale collassabili, inizialmente chiuse, con richiami e ritorni accessibili. Nel piè di pagina solo versione e data, secondo A6/D2.
 
 **Economia informativa:** ogni frase, etichetta, annotazione, freccia o didascalia deve introdurre informazione utile; elimina ovvietà, introduzioni vuote e duplicazioni. Non indebolire rigore, unità, condizioni, scale, diritti o testi alternativi accessibili. Le didascalie spiegano ciò che non è già visibile o deducibile dal contesto; omettile solo se effettivamente superflue. Non riciclare fotografie, illustrazioni o situazioni didattiche tra capitoli, ferma la possibilità di riusare tema, codice e componenti comuni. Questo principio non autorizza da solo modifiche massive ai capitoli pubblicati.
+
+**Interfacce e contenuti:** applica il principio di economia informativa anche quando progetti, implementi o rivedi un'interfaccia e quando redigi issue, specifiche funzionali o documenti progettuali.
+
+- Parti dall'attività del lettore o dello studente. Privilegia semplicità, immediatezza, leggibilità e facilità d'uso. Usa un linguaggio naturale, sintetico e adeguato al pubblico. Evita avvisi non necessari e componenti aggiunti per riempire lo spazio.
+- Conserva nella documentazione, nei metadati o negli strumenti di amministrazione le specifiche funzionali, tecniche, editoriali e progettuali, i dettagli implementativi, le procedure di elaborazione e le note metodologiche che non servono a chi usa il sito.
+- Applica la divulgazione progressiva alle sole informazioni secondarie utili. Non creare sezioni, finestre, tooltip o impostazioni avanzate per informazioni prive di utilità. Mantieni accessibili gli avvisi necessari per obblighi normativi, attribuzioni, sicurezza, accessibilità e decisioni consapevoli.
+- Verifica anche l'uso su mobile e riduci ingombro e scorrimento superflui, rispettando le regole della sezione 4 per grafici, tabelle e schemi. Prima di concludere un'implementazione o una revisione, passa in rassegna ogni elemento visibile. Elimina ciò che non aiuta a capire, orientarsi o raggiungere l'obiettivo. Tratta le informazioni superflue come un difetto di progettazione.
 
 ## 3. Identità, catalogo, tema e pubblicazione
 
